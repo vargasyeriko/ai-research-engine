@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Data — keep structure, ignore generated files
+_data/_yml/*.yml
+_data/_archive/
+_data/_summaries/
+_data/_memory/
+_data/autorun_log.txt
+
+# Keep starters and workbook template
+!_data/_yml_starters/
+!_data/workbook.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
